@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0"
+  class="in-text"
+  demote-non-dropping-particle="never"
+  page-range-format="expanded">
+
+  <info>
+    <title>Nature Minimal (Author et al. Year DOI)</title>
+    <id>http://www.zotero.org/styles/nature-minimal-etal-year-doi</id>
+    <link href="http://www.zotero.org/styles/nature" rel="template"/>
+    <author>
+      <name>Custom Style</name>
+    </author>
+    <category citation-format="numeric"/>
+    <updated>2026-01-01T00:00:00+00:00</updated>
+  </info>
+
+  <!-- Nature-style numeric superscript citations -->
+  <citation collapse="citation-number">
+    <layout vertical-align="sup">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+
+  <!-- Minimal bibliography -->
+  <bibliography>
+    <sort>
+      <key variable="author"/>
+      <key variable="issued"/>
+    </sort>
+
+    <layout suffix=".">
+      <!-- Lead author et al. -->
+      <names variable="author">
+        <name form="long" et-al="true" delimiter=", "/>
+      </names>
+      <text value="."/>  <!-- adds the period after 'et al.' -->
+
+      <!-- (Year) -->
+      <date variable="issued" prefix=" (" suffix=")">
+        <date-part name="year"/>
+      </date>
+
+      <!-- , DOI:XXXX -->
+      <text variable="DOI" prefix=", DOI:"/>
+    </layout>
+  </bibliography>
+
+</style>
